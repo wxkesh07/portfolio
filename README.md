@@ -1,6 +1,8 @@
 # Mukesh Kumar’s portfolio
 
-A React and Vite port of the [Framer portfolio](https://wxkesh.framer.website/). Includes the original homepage component, Paper and Ink themes, responsive sections, a standalone privacy page, and a custom 404. The résumé remains linked to its public PDF.
+[Live portfolio](https://wxkesh.pages.dev/)
+
+A React and Vite port of the [Framer portfolio](https://wxkesh.framer.website/). Includes the original homepage component, Paper and Ink themes, responsive sections, a standalone privacy page, and a custom 404. The résumé PDF is served with the portfolio.
 
 ## Local development
 
