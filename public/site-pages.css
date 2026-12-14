@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;600&display=swap");
+:root{--paper:#f7f6f3;--ink:#171717;--muted:#626262;color-scheme:light}
+:root[data-theme=ink]{--paper:#141414;--ink:#f5f4f0;--muted:#b3b3b0;color-scheme:dark}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif}
+.privacy{width:min(640px,calc(100% - 44px));margin:auto;padding:clamp(36px,9vw,104px) 0}
+.privacy h1{font:400 clamp(48px,10vw,90px)/1 Gloock,Georgia,serif;margin:28px 0}
+.privacy p{color:var(--muted)} a{color:inherit;text-underline-offset:4px}
+.missing{display:grid;place-items:center;min-height:100svh;position:relative;isolation:isolate}
+.missing h1{margin:0;padding-right:.095em;font:400 clamp(105px,25vw,320px)/1 Gloock,Georgia,serif;letter-spacing:-.095em;pointer-events:none}
+.missing::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;background:linear-gradient(90deg,var(--ink) 1px,transparent 1px),linear-gradient(var(--ink) 1px,transparent 1px);background-size:19px 19px;mask-image:radial-gradient(circle 180px at var(--x,50%) var(--y,50%),#000,transparent);transition:opacity .22s}
+.missing[data-reveal]::before{opacity:.13}
+@media(prefers-reduced-motion:reduce){.missing::before{display:none}}
